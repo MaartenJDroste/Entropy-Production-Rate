@@ -1,4 +1,4 @@
-This Mathematica code recreates the figures in the article "Maarten J. Droste, Maaike Remeijer, Robert Planqu\'e and Frank J. Bruggeman. A trade-off between force and flow may lead to reduced entropy production rate during faster microbial growth. The Journal of Physical Chemistry B, 129 (24): 5923–5936, June 2025 (https://doi.org/10.1021/acs.jpcb.4c08559)".
+The Mathematica notebooks and Excel files contain the code to recreate the figures in the article "Maarten J. Droste, Maaike Remeijer, Robert Planqu\'e and Frank J. Bruggeman. A trade-off between force and flow may lead to reduced entropy production rate during faster microbial growth. The Journal of Physical Chemistry B, 129 (24): 5923–5936, June 2025 (https://doi.org/10.1021/acs.jpcb.4c08559)".
 
 - Figure 2: Example metabolic network.nb
 - Figures 3, 7: Chemostat models for K. aerogenes and anaerobic yeast.nb
